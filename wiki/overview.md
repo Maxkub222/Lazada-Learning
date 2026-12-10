@@ -1,44 +1,51 @@
 ---
 title: Overview
 type: overview
-sources: []
+sources: [open-platform-oauth]
 updated: 2026-12-10
 ---
 
 # Lazada Learning — Overview
 
-*This page is a rolling synthesis of everything in the wiki. Updated as new sources are ingested and new understanding develops.*
+*หน้านี้เป็นการสังเคราะห์ภาพรวมของ wiki ทั้งหมด อัปเดตเมื่อมีการนำเข้าข้อมูลใหม่*
 
 ---
 
-## Current State
+## สถานะปัจจุบัน
 
-The wiki has just been initialized. No sources have been ingested yet.
-
-Once sources are added, this page will cover:
-
-- The core mechanics of selling on Lazada
-- Key levers for growth (traffic, conversion, fulfillment)
-- How Lazada's algorithm and advertising systems work
-- Regional nuances across SEA markets
-- Evolving competitive dynamics
+Wiki เพิ่งเริ่มต้น มีแหล่งข้อมูลแรกเกี่ยวกับ **Lazada Open Platform** (ด้านเทคนิค/developer) ยังไม่มีข้อมูลเกี่ยวกับ seller operations โดยตรง
 
 ---
 
-## Open Questions
+## สิ่งที่รู้แล้ว
 
-*(Questions worth investigating as the wiki grows)*
+### Lazada Open Platform & API Integration
 
-- What are the highest-leverage actions for a new Lazada seller?
-- How does Lazada's search ranking algorithm work, and what signals matter most?
-- How does LazMall differ from marketplace in practice — conversion, trust, cost?
-- What is the optimal ad spend strategy across Sponsored Solutions product types?
-- How do major campaigns (11.11, 12.12) change seller economics?
+Lazada เปิด API ผ่าน [[lazada-open-platform]] ให้ developer เข้าถึงข้อมูล seller โดยใช้ OAuth 2.0 มาตรฐาน โดยมีระบบ authorization 3 ระดับ:
+
+- **ABA** — สำหรับระบบภายในองค์กร whitelist จำกัด 60 ร้าน
+- **ALA** — สำหรับ B2B developer ในช่วง testing
+- **ASA** — สำหรับ app ที่ go-live แล้ว ต้องซื้อ subscription ใน Service Market ก่อน
+
+Token management เป็นจุดสำคัญที่ต้องดูแล — Access Token อายุสั้นแค่ 10 วัน และ Refresh Token 50 วัน ต้องมีระบบ refresh อัตโนมัติ
 
 ---
 
-## Knowledge Gaps
+## คำถามที่ยังเปิดอยู่
 
-*(Areas not yet covered by any ingested source)*
+- แหล่งข้อมูล seller operations (listing, pricing, inventory) ยังไม่ถูก ingest
+- กลไก search ranking ของ Lazada ทำงานอย่างไร?
+- LazMall กับ marketplace seller แตกต่างกันอย่างไรในทางปฏิบัติ?
+- กลยุทธ์ ad spend ที่เหมาะสมสำหรับ Sponsored Solutions คืออะไร?
+- Campaign ใหญ่ (11.11, 12.12) ส่งผลต่อเศรษฐกิจของ seller อย่างไร?
 
-- All areas — wiki is empty.
+---
+
+## ช่องว่างที่ยังขาด
+
+- Seller Center operations (listing, SKU, pricing, inventory)
+- Lazada Advertising / Sponsored Solutions
+- Fulfillment — FBL vs self-ship
+- Campaign mechanics
+- Search & recommendation algorithm
+- Regional nuances (TH, ID, PH, MY, SG, VN)

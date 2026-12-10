@@ -20,7 +20,9 @@ Master catalog of all pages in this wiki. Updated on every ingest, query-filing,
 
 ## Sources
 
-*No sources ingested yet.*
+| Page | Source | วันที่ |
+|---|---|---|
+| [[open-platform-oauth]] | Lazada Open Platform — Authorization Guide | 2026-12-10 |
 
 ---
 
@@ -32,7 +34,10 @@ Master catalog of all pages in this wiki. Updated on every ingest, query-filing,
 
 ## Concepts
 
-*No concept pages yet.*
+| Page | หัวข้อ |
+|---|---|
+| [[lazada-open-platform]] | ภาพรวมของ Lazada Open Platform และนโยบาย authorization |
+| [[oauth-authorization]] | กระบวนการ OAuth, Access Token, Refresh Token |
 
 ---
 
