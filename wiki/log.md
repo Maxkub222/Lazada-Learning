@@ -5,6 +5,15 @@ Types: `ingest`, `query`, `lint`, `setup`
 
 ---
 
+## [2026-12-11] ingest | Lazada Open Platform — GenerateAccessToken API Reference
+
+นำเข้า API reference สำหรับ `/auth/token/create`
+- สร้าง `wiki/sources/open-platform-generate-access-token.md`
+- อัปเดต `wiki/concepts/oauth-authorization.md` — เพิ่ม API details และ InvalidCode causes
+- อัปเดต `wiki/index.md`
+
+---
+
 ## [2026-12-10] ingest | Lazada Open Platform — Authorization Guide
 
 นำเข้าเอกสาร Lazada Open Platform OAuth 2.0 authorization guide

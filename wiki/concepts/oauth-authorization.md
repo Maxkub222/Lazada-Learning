@@ -2,7 +2,7 @@
 title: "OAuth Authorization — Lazada Open Platform"
 type: concept
 tags: [oauth, access-token, refresh-token, authorization, api, developer]
-sources: [open-platform-oauth]
+sources: [open-platform-oauth, open-platform-generate-access-token]
 updated: 2026-12-10
 ---
 
@@ -87,17 +87,41 @@ https://auth.lazada.com/oauth/authorize
 
 ---
 
+## GenerateAccessToken API
+
+**Endpoint:** `POST https://auth.lazada.com/rest/auth/token/create`
+
+**Parameters ที่ต้องส่ง (นอกจาก common parameters):**
+
+| Parameter | Required | หมายเหตุ |
+|---|---|---|
+| `code` | ใช่ | Authorization code จาก callback URL |
+| `uuid` | ไม่ | **ไม่มีผล — ห้ามใช้** |
+
+**Common parameters ที่ทุก API ต้องมี:** `app_key`, `timestamp`, `sign_method`, `sign`
+
+**สาเหตุ InvalidCode error:**
+- Code ถูกใช้ไปแล้ว — **แต่ละ code ใช้ได้ครั้งเดียวเท่านั้น**
+- Code หมดอายุ (เกิน 30 นาที)
+- `client_id` ตอน authorize ไม่ตรงกับ `app_key` ตอนเรียก API
+
+ดูรายละเอียด API เต็มได้ที่ [[open-platform-generate-access-token]]
+
+---
+
 ## ข้อควรระวัง / Best Practices
 
 1. **เรียก GenerateAccessToken ภายใน 30 นาที** หลังได้รับ authorization code
-2. **ตั้งระบบ refresh อัตโนมัติ** ก่อน Access Token expire (ทุก 10 วัน)
-3. **แจ้ง seller** ล่วงหน้าก่อน Refresh Token expire (50 วัน) เพื่อทำ re-authorization
-4. **ตรวจสอบ redirect_uri** ต้องตรงกัน 100% กับที่ตั้งค่าใน App Console
-5. **QR code login ไม่รองรับ** ในขั้นตอน authorization — ต้องใช้ email/password เท่านั้น
+2. **Code ใช้ได้ครั้งเดียว** — ถ้า error ต้องให้ seller authorize ใหม่เพื่อขอ code ใหม่
+3. **ตั้งระบบ refresh อัตโนมัติ** ก่อน Access Token expire (ทุก 10 วัน)
+4. **แจ้ง seller** ล่วงหน้าก่อน Refresh Token expire (50 วัน) เพื่อทำ re-authorization
+5. **ตรวจสอบ redirect_uri** ต้องตรงกัน 100% กับที่ตั้งค่าใน App Console
+6. **QR code login ไม่รองรับ** ในขั้นตอน authorization — ต้องใช้ email/password เท่านั้น
 
 ---
 
 ## ดูเพิ่มเติม
 
 - [[lazada-open-platform]] — ภาพรวมของ Open Platform และนโยบาย authorization ทั้ง 3 แบบ
-- [[open-platform-oauth]] — บทสรุปเอกสารต้นฉบับ
+- [[open-platform-oauth]] — Authorization flow และ 3 นโยบาย (ABA/ALA/ASA)
+- [[open-platform-generate-access-token]] — API reference เต็มสำหรับ GenerateAccessToken

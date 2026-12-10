@@ -23,6 +23,7 @@ Master catalog of all pages in this wiki. Updated on every ingest, query-filing,
 | Page | Source | วันที่ |
 |---|---|---|
 | [[open-platform-oauth]] | Lazada Open Platform — Authorization Guide | 2026-12-10 |
+| [[open-platform-generate-access-token]] | GenerateAccessToken API Reference | 2026-12-10 |
 
 ---
 

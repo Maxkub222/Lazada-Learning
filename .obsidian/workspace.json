@@ -209,8 +209,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9c4ae589476d3435",
+  "active": "3bbda9df478fb378",
   "lastOpenFiles": [
+    "wiki/log.md.tmp.12336.7bb89127335f",
+    "wiki/concepts/oauth-authorization.md.tmp.12336.6fca01f9645b",
+    "wiki/concepts/oauth-authorization.md.tmp.12336.7201e19cc4ee",
+    "wiki/sources/open-platform-generate-access-token.md",
     "raw/Open Platform.md",
     "raw/Open Platform 1.md",
     "wiki/concepts/lazada-open-platform.md",
@@ -228,7 +232,6 @@
     "wiki/overview.md",
     "CLAUDE.md",
     "wiki",
-    "raw/assets",
-    "raw"
+    "raw/assets"
   ]
 }
