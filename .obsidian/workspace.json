@@ -204,8 +204,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "9c4ae589476d3435",
+  "active": "3bbda9df478fb378",
   "lastOpenFiles": [
+    "wiki/overview.md",
+    "wiki/log.md",
+    "wiki/index.md",
+    "CLAUDE.md",
+    "wiki",
+    "raw/assets",
+    "raw",
     "Welcome.md"
   ]
 }
