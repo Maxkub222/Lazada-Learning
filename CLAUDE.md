@@ -13,6 +13,9 @@ wiki/         LLM-generated markdown. All pages here are owned and maintained by
   index.md    Master catalog of all wiki pages (updated on every ingest).
   log.md      Append-only activity log (ingest / query / lint entries).
   overview.md High-level synthesis — the "state of the wiki" summary.
+summarize/    LLM-generated code examples derived from ingested sources. Updated on every relevant ingest.
+  lazada-oauth.ts   Full OAuth workflow in TypeScript (typed).
+  lazada-oauth.js   Same workflow in JavaScript (CommonJS).
 CLAUDE.md     This file — the schema and instructions. Co-evolve as needed.
 ```
 
@@ -59,6 +62,7 @@ When the user drops a source into `raw/` and says to process it:
 5. **Update** `wiki/overview.md` if the source shifts the overall picture.
 6. **Update** `wiki/index.md` — add the new source page and any new entity/concept pages created.
 7. **Append** to `wiki/log.md` with the format: `## [YYYY-MM-DD] ingest | <Source Title>`.
+8. **Update** `summarize/` files if the source contains workflow or API information — add or revise functions, types, and comments to reflect new knowledge. Update the "อัปเดตล่าสุด" date and sources list at the top of each file.
 
 When updating existing pages, note contradictions explicitly: `> **Contradicts:** [[other-page]] which claims X`.
 

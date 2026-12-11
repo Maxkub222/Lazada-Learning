@@ -54,17 +54,17 @@ updated: 2026-12-10
 
 ## Response Parameters
 
-| Field | Type | หมายเหตุ |
-|---|---|---|
-| `access_token` | String | Token สำหรับเรียก API |
-| `expires_in` | Number/String | วินาทีที่เหลือก่อน access_token หมดอายุ |
-| `refresh_token` | String | Token สำหรับขอ access_token ใหม่ |
-| `refresh_expires_in` | String | วินาทีที่เหลือก่อน refresh_token หมดอายุ |
-| `country` | String | รหัสประเทศ (sg/my/ph/th/id/vn) |
-| `country_user_info` | Object[] | ข้อมูลร้านค้าในแต่ละประเทศ |
-| `account_platform` | String | เสมอเป็น `seller_center` |
-| `account` | String | Email ที่ seller ใช้ login |
-| `account_id` | String | **เป็น null เสมอ** เมื่อ account_platform = seller_center |
+| Field                | Type          | หมายเหตุ                                                  |
+| -------------------- | ------------- | --------------------------------------------------------- |
+| `access_token`       | String        | Token สำหรับเรียก API                                     |
+| `expires_in`         | Number/String | วินาทีที่เหลือก่อน access_token หมดอายุ                   |
+| `refresh_token`      | String        | Token สำหรับขอ access_token ใหม่                          |
+| `refresh_expires_in` | String        | วินาทีที่เหลือก่อน refresh_token หมดอายุ                  |
+| `country`            | String        | รหัสประเทศ (sg/my/ph/th/id/vn)                            |
+| `country_user_info`  | Object[]      | ข้อมูลร้านค้าในแต่ละประเทศ                                |
+| `account_platform`   | String        | เสมอเป็น `seller_center`                                  |
+| `account`            | String        | Email ที่ seller ใช้ login                                |
+| `account_id`         | String        | **เป็น null เสมอ** เมื่อ account_platform = seller_center |
 
 ---
 

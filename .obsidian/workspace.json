@@ -4,41 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b10e56b41c5a4873",
+        "id": "d9d428bd719825cc",
         "type": "tabs",
         "children": [
           {
-            "id": "9c4ae589476d3435",
+            "id": "32b35f383e356127",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "raw/Open Platform 1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Open Platform 1"
-            }
-          }
-        ]
-      },
-      {
-        "id": "779a5b54833af3aa",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "3be4225999c10e04",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wiki/concepts/oauth-authorization.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "oauth-authorization"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -119,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "raw/Open Platform 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -194,8 +169,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -209,29 +183,29 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3bbda9df478fb378",
+  "active": "32b35f383e356127",
   "lastOpenFiles": [
+    "CLAUDE.md.tmp.29376.b573d69e35b0",
+    "CLAUDE.md.tmp.29376.6511715e813e",
+    "summarize/lazada-oauth.js",
+    "summarize/lazada-oauth.js.tmp.29376.d4fbb3c30ae5",
+    "summarize/lazada-oauth.ts",
+    "summarize",
+    "raw/Open Platform.md",
+    "raw/Open Platform 1.md",
+    "wiki/overview.md",
+    "wiki/sources/open-platform-oauth.md",
+    "wiki/sources/open-platform-generate-access-token.md",
+    "wiki/concepts/oauth-authorization.md",
+    "Untitled 1",
+    "Untitled",
+    "wiki/concepts/lazada-open-platform.md",
     "wiki/log.md.tmp.12336.7bb89127335f",
     "wiki/concepts/oauth-authorization.md.tmp.12336.6fca01f9645b",
     "wiki/concepts/oauth-authorization.md.tmp.12336.7201e19cc4ee",
-    "wiki/sources/open-platform-generate-access-token.md",
-    "raw/Open Platform.md",
-    "raw/Open Platform 1.md",
-    "wiki/concepts/lazada-open-platform.md",
-    "wiki/concepts/oauth-authorization.md",
     "wiki/log.md",
     "wiki/index.md",
-    "wiki/sources/open-platform-oauth.md",
-    "wiki/index.md.tmp.24272.6ac4c2014fba",
-    "wiki/overview.md.tmp.24272.9d8fa89093eb",
-    "wiki/concepts/oauth-authorization.md.tmp.24272.dec53c29b341",
-    "wiki/concepts/lazada-open-platform.md.tmp.24272.20a565f4986f",
-    "wiki/concepts",
-    "wiki/sources",
     "Welcome.md",
-    "wiki/overview.md",
-    "CLAUDE.md",
-    "wiki",
-    "raw/assets"
+    "CLAUDE.md"
   ]
 }
