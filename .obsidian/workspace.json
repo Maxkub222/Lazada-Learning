@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "d9d428bd719825cc",
+        "id": "c62bcf4cc246d4ce",
         "type": "tabs",
         "children": [
           {
-            "id": "32b35f383e356127",
+            "id": "a435174dfb01646c",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "summarize/workflow.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "workflow"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "summarize/workflow.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -183,14 +188,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "32b35f383e356127",
+  "active": "a435174dfb01646c",
   "lastOpenFiles": [
+    "wiki/concepts/lazada-open-platform.md",
+    "summarize/workflow.md",
+    "summarize",
     "CLAUDE.md.tmp.29376.b573d69e35b0",
     "CLAUDE.md.tmp.29376.6511715e813e",
     "summarize/lazada-oauth.js",
     "summarize/lazada-oauth.js.tmp.29376.d4fbb3c30ae5",
     "summarize/lazada-oauth.ts",
-    "summarize",
     "raw/Open Platform.md",
     "raw/Open Platform 1.md",
     "wiki/overview.md",
@@ -199,10 +206,8 @@
     "wiki/concepts/oauth-authorization.md",
     "Untitled 1",
     "Untitled",
-    "wiki/concepts/lazada-open-platform.md",
     "wiki/log.md.tmp.12336.7bb89127335f",
     "wiki/concepts/oauth-authorization.md.tmp.12336.6fca01f9645b",
-    "wiki/concepts/oauth-authorization.md.tmp.12336.7201e19cc4ee",
     "wiki/log.md",
     "wiki/index.md",
     "Welcome.md",
